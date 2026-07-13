@@ -1,0 +1,16 @@
+customer_id,tactic,sale_made
+1,discount,1
+2,freebie,0
+3,discount,1
+4,none,0
+5,freebie,1
+6,discount,1
+7,none,0
+8,freebie,0
+9,discount,1
+10,freebie,1
+11,discount,1
+12,freebie,1
+13,none,0
+14,discount,0
+15,freebie,1
