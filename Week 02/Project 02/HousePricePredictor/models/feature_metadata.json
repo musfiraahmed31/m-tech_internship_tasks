@@ -1,0 +1,38 @@
+{
+    "features": [
+        "Area",
+        "Bedrooms",
+        "Bathrooms",
+        "Floors",
+        "Age",
+        "Parking",
+        "Location",
+        "Property Type"
+    ],
+    "numeric_cols": [
+        "Area",
+        "Bedrooms",
+        "Bathrooms",
+        "Floors",
+        "Age",
+        "Parking"
+    ],
+    "categorical_cols": [
+        "Location",
+        "Property Type"
+    ],
+    "categorical_classes": {
+        "Location": [
+            "Downtown",
+            "Rural",
+            "Suburbs",
+            "Uptown"
+        ],
+        "Property Type": [
+            "Apartment",
+            "Condo",
+            "House",
+            "Townhouse"
+        ]
+    }
+}

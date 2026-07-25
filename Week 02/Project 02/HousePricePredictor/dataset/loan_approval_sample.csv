@@ -1,0 +1,16 @@
+Age,Income,Credit_Score,Loan_Amount,Employment_Status,Education_Level,Loan_Approved
+25,45000,650,15000,Employed,Bachelors,0
+34,75000,720,25000,Employed,Masters,1
+45,120000,800,50000,Self-Employed,PhD,1
+22,25000,580,10000,Unemployed,High School,0
+50,90000,690,30000,Employed,Bachelors,1
+28,55000,710,18000,Employed,Masters,1
+38,82000,640,28000,Self-Employed,Bachelors,0
+41,95000,760,40000,Employed,Masters,1
+29,48000,610,12000,Unemployed,Bachelors,0
+35,62000,680,22000,Employed,High School,1
+55,110000,780,60000,Self-Employed,PhD,1
+24,32000,600,8000,Employed,Bachelors,0
+31,68000,740,20000,Employed,Masters,1
+48,105000,790,45000,Employed,PhD,1
+27,42000,630,14000,Self-Employed,High School,0

@@ -1,0 +1,8 @@
+@echo off
+if not exist "venv\Scripts\python.exe" (
+    echo Virtual environment not found. Please wait, creating it now...
+    python -m venv venv
+    "venv\Scripts\python.exe" -m pip install -r requirements.txt
+)
+"venv\Scripts\python.exe" main.py
+pause

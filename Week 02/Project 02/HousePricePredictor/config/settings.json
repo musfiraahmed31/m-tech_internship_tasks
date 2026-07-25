@@ -1,0 +1,29 @@
+{
+    "appearance": {
+        "theme": "Dark",
+        "font_size": "Medium",
+        "dashboard_zoom": 100,
+        "enable_animations": true,
+        "show_tooltips": true
+    },
+    "machine_learning": {
+        "default_model_folder": "models",
+        "default_dataset_folder": "dataset",
+        "auto_load_last": true,
+        "auto_save": true,
+        "enable_scaling": true,
+        "train_test_split": 80
+    },
+    "reports": {
+        "default_export_folder": "reports",
+        "default_pdf_name": "Prediction_Report",
+        "include_charts": true,
+        "include_history": true
+    },
+    "notifications": {
+        "show_success": true,
+        "show_error": true,
+        "show_warning": true,
+        "play_sound": false
+    }
+}

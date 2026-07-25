@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "E:\Projects\M_Projects\Project 01\HousePricePredictor\main.py", line 30, in <module>
+    main()
+  File "E:\Projects\M_Projects\Project 01\HousePricePredictor\main.py", line 25, in main
+    HousePricePredictorApp(app)
+  File "E:\Projects\M_Projects\Project 01\HousePricePredictor\main.py", line 19, in __init__
+    self.main_view = MainView(self.master)
+                     ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Projects\M_Projects\Project 01\HousePricePredictor\ui\main_view.py", line 73, in __init__
+    self.history_controller = HistoryController(self.views["Prediction History"], self.app_state)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Projects\M_Projects\Project 01\HousePricePredictor\utils\history_controller.py", line 21, in __init__
+    self.view.apply_btn.configure(command=self.apply_filters)
+    ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'HistoryPage' object has no attribute 'apply_btn'
